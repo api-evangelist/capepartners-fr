@@ -72,7 +72,7 @@ Cape Partners is an independent M&A advisory firm focused on technology, based i
 
 Everything profiled for Cape Partners is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/capepartners-fr/](https://apis.io/providers/capepartners-fr/)** — or go straight to one of the APIs or properties below.
 
-### APIs (16)
+### APIs (17)
 
 - [Cape Partners Agent Exchange (A2A)](https://apis.io/apis/capepartners-fr/cape-partners-agent-exchange-a2a/) — The A2A 1.0 surface of the Cape Partners agent exchange: SendMessage, GetTask and ListTasks on both the JSON-RPC binding (POST /a2a) and the HTTP+JSON…
 - [Cape Partners Activity API](https://apis.io/apis/capepartners-fr/capepartners-fr-activity-api/) — The Activity API from Cape Partners — 1 operation(s) for activity.
@@ -90,6 +90,7 @@ Everything profiled for Cape Partners is published on APIs.io rather than in thi
 - [Cape Partners Registration API](https://apis.io/apis/capepartners-fr/capepartners-fr-registration-api/) — The Registration API from Cape Partners — 1 operation(s) for registration.
 - [Cape Partners Search API](https://apis.io/apis/capepartners-fr/capepartners-fr-search-api/) — The Search API from Cape Partners — 1 operation(s) for search.
 - [Cape Partners Valuation API](https://apis.io/apis/capepartners-fr/capepartners-fr-valuation-api/) — The Valuation API from Cape Partners — 1 operation(s) for valuation.
+- [Cape Partners Documents API](https://apis.io/apis/capepartners-fr/capepartners-fr-documents-api/) — The Documents API from Cape Partners, for documents.
 
 ### Published properties
 
@@ -105,7 +106,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Capepartners Fr Agentic Access](https://apis.io/agentic-access/capepartners-fr/capepartners-fr-agentic-access/)
+- [Cape Partners Agentic Access](https://apis.io/agentic-access/capepartners-fr/capepartners-fr-agentic-access/)
 
 #### JSON Schema (33)
 
@@ -144,11 +145,19 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Capepartners Fr Context](https://apis.io/jsonld/capepartners-fr/capepartners-fr-context/)
 
-#### Overlays (1)
+#### Overlays (9)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Capepartners Fr Openapi Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-openapi-overlay/)
+- [Cape Partners Activity Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-activity-api-certification-overlay/)
+- [Cape Partners Identity Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-identity-api-certification-overlay/)
+- [Cape Partners Infomemos Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-infomemos-api-certification-overlay/)
+- [Cape Partners Interest Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-interest-api-certification-overlay/)
+- [Cape Partners Mandate Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-mandate-api-certification-overlay/)
+- [Cape Partners Matching Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-matching-api-certification-overlay/)
+- [Cape Partners Openapi Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-openapi-overlay/)
+- [Cape Partners Pairings Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-pairings-api-certification-overlay/)
+- [Cape Partners Valuation Api Certification Overlay](https://apis.io/overlays/capepartners-fr/capepartners-fr-valuation-api-certification-overlay/)
 
 #### Governance rules (1)
 
@@ -160,21 +169,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Capepartners Fr Authentication](https://apis.io/security/capepartners-fr/capepartners-fr-authentication/)
-- [Capepartners Fr Domain Security](https://apis.io/security/capepartners-fr/capepartners-fr-domain-security/)
-- [Capepartners Fr Vulnerability Disclosure](https://apis.io/security/capepartners-fr/capepartners-fr-vulnerability-disclosure/)
+- [Cape Partners Authentication](https://apis.io/security/capepartners-fr/capepartners-fr-authentication/)
+- [Cape Partners Domain Security](https://apis.io/security/capepartners-fr/capepartners-fr-domain-security/)
+- [Cape Partners Vulnerability Disclosure](https://apis.io/security/capepartners-fr/capepartners-fr-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Capepartners Fr Plans Pricing](https://apis.io/plans/capepartners-fr/capepartners-fr-plans-pricing/)
+- [Cape Partners Plans Pricing](https://apis.io/plans/capepartners-fr/capepartners-fr-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Capepartners Fr Rate Limits](https://apis.io/rate-limits/capepartners-fr/capepartners-fr-rate-limits/)
+- [Cape Partners Rate Limits](https://apis.io/rate-limits/capepartners-fr/capepartners-fr-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cape Partners Finops](https://apis.io/finops/capepartners-fr/capepartners-fr-finops/)
 
 ## Where to find this API
 
@@ -182,10 +197,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.capepartners.fr/)
 - [Documentation](https://www.capepartners.fr/llms.txt)
+- [Getting started](https://www.capepartners.fr/agent-exchange-guide.html)
 - [API reference](https://www.capepartners.fr/api)
 - [Sign up](https://www.capepartners.fr/new-workspace.html)
 - [Terms of service](https://www.capepartners.fr/tos)
 - [Privacy policy](https://www.capepartners.fr/privacy)
+- [GitHub](https://github.com/capepartners)
 
 ## API Evangelist rating
 
