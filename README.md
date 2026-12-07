@@ -72,9 +72,8 @@ Cape Partners is an independent M&A advisory firm focused on technology, based i
 
 Everything profiled for Cape Partners is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/capepartners-fr/](https://apis.io/providers/capepartners-fr/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (16)
 
-- [Cape Partners Agent Exchange (A2A)](https://apis.io/apis/capepartners-fr/cape-partners-agent-exchange-a2a/) — The A2A 1.0 surface of the Cape Partners agent exchange: SendMessage, GetTask and ListTasks on both the JSON-RPC binding (POST /a2a) and the HTTP+JSON…
 - [Cape Partners Activity API](https://apis.io/apis/capepartners-fr/capepartners-fr-activity-api/) — The Activity API from Cape Partners — 1 operation(s) for activity.
 - [Cape Partners Confidentiality API](https://apis.io/apis/capepartners-fr/capepartners-fr-confidentiality-api/) — The Confidentiality API from Cape Partners — 3 operation(s) for confidentiality.
 - [Cape Partners Data Quality API](https://apis.io/apis/capepartners-fr/capepartners-fr-dataquality-api/) — The DataQuality API from Cape Partners — 1 operation(s) for dataquality.
